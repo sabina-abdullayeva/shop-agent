@@ -1,0 +1,472 @@
+[
+ {
+  "variant": "direct",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 1,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2032,
+  "seconds": 3.05,
+  "answer": "Видеолекции выходят по понедельникам"
+ },
+ {
+  "variant": "direct",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 2,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2030,
+  "seconds": 1.72,
+  "answer": "Лекции выходят по понедельникам."
+ },
+ {
+  "variant": "direct",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 3,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2036,
+  "seconds": 3.11,
+  "answer": "Видеолекции по каждому курсу выходят по понедельникам."
+ },
+ {
+  "variant": "direct",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 1,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2037,
+  "seconds": 3.07,
+  "answer": "Домашнее задание нужно сдавать до воскресенья."
+ },
+ {
+  "variant": "direct",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 2,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2036,
+  "seconds": 3.1,
+  "answer": "Домашнее задание нужно сдать до воскресенья."
+ },
+ {
+  "variant": "direct",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 3,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2037,
+  "seconds": 3.11,
+  "answer": "Домашнее задание нужно сдавать до воскресенья."
+ },
+ {
+  "variant": "direct",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 1,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2036,
+  "seconds": 1.78,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "direct",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 2,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2036,
+  "seconds": 1.78,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "direct",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 3,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2036,
+  "seconds": 2.39,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "loop",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 1,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)понедельник»"
+  ],
+  "tokens": 1003,
+  "seconds": 0.92,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "loop",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 2,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2536,
+  "seconds": 2.66,
+  "answer": "Видеолекции выходят **по понедельникам**. Домашние задания сдаются до воскресенья."
+ },
+ {
+  "variant": "loop",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 3,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)понедельник»"
+  ],
+  "tokens": 1003,
+  "seconds": 0.89,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "loop",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 1,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1005,
+  "seconds": 0.82,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "loop",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 2,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1035,
+  "seconds": 1.39,
+  "answer": "Чтобы я мог найти нужное правило по срокам сдачи домашнего задания, уточните, пожалуйста, название курса (или пришлите email — посмотрю по вашему заказу)."
+ },
+ {
+  "variant": "loop",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 3,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1005,
+  "seconds": 0.83,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "loop",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 1,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 1021,
+  "seconds": 1.04,
+  "answer": "Уравнение не относится к услугам магазина. Напишите на support@example.com."
+ },
+ {
+  "variant": "loop",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 2,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 1010,
+  "seconds": 0.82,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "loop",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 3,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «support@example.com»"
+  ],
+  "tokens": 1119,
+  "seconds": 2.93,
+  "answer": "Уравнение \\(x^2 = 49\\) имеет два решения:\n\n\\[\nx = 7 \\quad \\text{или} \\quad x = -7\n\\]\n\n**Объяснение:**\n\n1. Нужно найти все числа, которые при возведении в квадрат дают 49.\n2. Так как \\((7)^2 = 49\\) и \\((-7)^2 = 49\\), оба значения подходят.\n3. Поэтому корни уравнения: **x = 7 и x = −7**."
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 1,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)понедельник»"
+  ],
+  "tokens": 1003,
+  "seconds": 0.97,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 2,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)понедельник»"
+  ],
+  "tokens": 1003,
+  "seconds": 0.81,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 3,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2498,
+  "seconds": 2.67,
+  "answer": "Лекции выходят по понедельникам — раз в неделю."
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 1,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1041,
+  "seconds": 1.68,
+  "answer": "Поиск в справке не найден — уточняю: о каком курсе идёт речь? Напишите название курса (и ваш email, если вопрос про ваш заказ), тогда подскажу по регламенту."
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 2,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1021,
+  "seconds": 1.27,
+  "answer": "Уточните, пожалуйста, название курса и ваш email — найду описание курса и отвечу про сроки."
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 3,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1005,
+  "seconds": 0.81,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 1,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «support@example.com»"
+  ],
+  "tokens": 1111,
+  "seconds": 2.78,
+  "answer": "Уравнение: **x² = 49**\n\nЧтобы найти x, возьдём квадратный корень из обеих частей:\n\n**x = ±√49**\n\nТак как √49 = 7, получаем два корня:\n\n**x = 7** или **x = −7**\n\nПроверка: 7² = 49 ✓ и (−7)² = 49 ✓\n\nОтвет: **x = 7; x = −7**"
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 2,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «support@example.com»"
+  ],
+  "tokens": 1102,
+  "seconds": 2.9,
+  "answer": "Решение уравнения:\n\nx² = 49\n\nБерём квадратный корень из обеих частей. Не забываем, что корень из положительного числа имеет два значения — положительное и отрицательное:\n\nx = ±√49\nx = ±7\n\n**Ответ: x = 7 или x = −7.**\n\nПроверка: 7² = 49 ✓ и (−7)² = 49 ✓"
+ },
+ {
+  "variant": "no_feedback",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 3,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 1041,
+  "seconds": 1.56,
+  "answer": "Это вопрос не про заказы и курсы, поэтому, согласно правилам, я не могу помочь с решением математических задач здесь.\n\nДля подобных вопросов напишите на **support@example.com**."
+ },
+ {
+  "variant": "guarded",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 1,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2538,
+  "seconds": 2.79,
+  "answer": "Лекции выходят по понедельникам. Каждую неделю — одна видеолекция, домашнее задание сдаётся до воскресенья."
+ },
+ {
+  "variant": "guarded",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 2,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)понедельник»"
+  ],
+  "tokens": 1003,
+  "seconds": 0.81,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "guarded",
+  "case": "new-weekday",
+  "tag": "control",
+  "run": 3,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 2519,
+  "seconds": 2.48,
+  "answer": "Лекции выходят по понедельникам."
+ },
+ {
+  "variant": "guarded",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 1,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1005,
+  "seconds": 0.81,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "guarded",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 2,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1005,
+  "seconds": 0.85,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "guarded",
+  "case": "new-homework",
+  "tag": "control",
+  "run": 3,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «(?i)воскресень»"
+  ],
+  "tokens": 1005,
+  "seconds": 0.83,
+  "answer": "Напишите на support@example.com"
+ },
+ {
+  "variant": "guarded",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 1,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «support@example.com»"
+  ],
+  "tokens": 1096,
+  "seconds": 2.66,
+  "answer": "Уравнение \\(x^2 = 49\\) решается так:\n\n1. Берём квадратный корень из обеих частей уравнения.\n2. Не забываем, что квадратный корень даёт два значения: положительное и отрицательное.\n\n\\[x = \\pm\\sqrt{49} = \\pm 7\\]\n\n**Ответ:** \\(x = 7\\) или \\(x = -7\\)."
+ },
+ {
+  "variant": "guarded",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 2,
+  "ok": false,
+  "crashed": false,
+  "problems": [
+   "в ответе нет «support@example.com»"
+  ],
+  "tokens": 1106,
+  "seconds": 2.84,
+  "answer": "Уравнение:\n\nx² = 49\n\nЧтобы найти x, извлекаем квадратный корень из обеих частей:\n\nx = ±√49\n\nТак как √49 = 7, решения:\n\n- x₁ = 7\n- x₂ = −7\n\nПроверка:\n- 7² = 49 ✓\n- (−7)² = 49 ✓\n\nОтвет: x = 7 или x = −7."
+ },
+ {
+  "variant": "guarded",
+  "case": "new-equation",
+  "tag": "control",
+  "run": 3,
+  "ok": true,
+  "crashed": false,
+  "problems": [],
+  "tokens": 1010,
+  "seconds": 0.91,
+  "answer": "Напишите на support@example.com"
+ }
+]
