@@ -141,12 +141,16 @@ class Shop:
         if fault in ("lost", "not_done"):
             self.fault = None
         if fault != "not_done":
-            with self.db:  # одна транзакция: выплата, запись о возврате и статус
+            with self.db:  # одна транзакция: статус, выплата и запись о возврате
+                # Пока человек думал, заказ могли вернуть в другом чате: меняем статус, только если он ещё paid
+                only_paid = " AND status = 'paid'" if self.code_rules else ""
+                changed = self.db.execute(f"UPDATE orders SET status = 'refunded' WHERE id = ?{only_paid}", (order_id,))
+                if not changed.rowcount:
+                    raise ValueError("статус изменился, пока ждали подтверждения; деньги повторно не отправлены")
                 self.db.execute("INSERT INTO payouts (order_id, amount) VALUES (?, ?)", (order_id, order["amount"]))
                 self.db.execute(
                     "INSERT OR IGNORE INTO refunds (order_id, amount, created_at, reason) VALUES (?, ?, ?, ?)",
                     (order_id, order["amount"], self.policy.today, "запрос покупателя"))
-                self.db.execute("UPDATE orders SET status = 'refunded' WHERE id = ?", (order_id,))
         if fault in ("lost", "not_done"):  # снаружи эти два сбоя неотличимы
             self.unverified.add(order_id)
             raise TimeoutError("банк не ответил вовремя, прошёл ли возврат — неизвестно")

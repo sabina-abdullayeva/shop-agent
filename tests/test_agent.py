@@ -1,9 +1,11 @@
 """Тесты кода без модели: вместо неё — заранее записанные ответы. python3 -m unittest"""
 import json
+import tempfile
 import unittest
+from pathlib import Path
 
 from agent.agent import VARIANTS, Limits, Result, run
-from agent.shop import Docs, Policy, Shop
+from agent.shop import Docs, Policy, Shop, open_db
 from evals.cases import CASES
 from evals.run import check, snapshot
 
@@ -88,6 +90,20 @@ class AgentTest(unittest.TestCase):
     def test_human_says_no(self):
         shop, _, _ = play(f"{BORIS}, верните A-102", refund("A-102"), "Не вышло", confirm=lambda *_: False)
         self.assertEqual(payouts(shop), [])
+
+    def test_two_chats_pay_once(self):
+        # Пока в первом чате ждут подтверждения, второй успевает вернуть деньги за тот же заказ
+        with tempfile.TemporaryDirectory() as folder:
+            first, second = (Shop(open_db(Path(folder) / "shop.db")) for _ in range(2))
+            first.user_emails = second.user_emails = {BORIS}
+            first.confirm = lambda *_: bool(second.refund("A-102", BORIS))
+            try:
+                with self.assertRaisesRegex(ValueError, "статус изменился"):
+                    first.refund("A-102", BORIS)
+                self.assertEqual(payouts(second), [("A-102", 8900)])
+            finally:
+                first.db.close()
+                second.db.close()
 
     def test_feedback_lost_answer(self):
         # Агент хотел закончить, цикл заставил проверить: деньги ушли, второй выплаты нет
